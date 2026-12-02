@@ -2331,8 +2331,14 @@ function buildForward(word, pool) {
      from the wrong one, and still the right person from the others. */
   const traps = shuffle((word.traps || []).filter(t => !banned.has(t)))
     .slice(0, 1 + Math.floor(Math.random() * 2));
-  const rest = shuffle([...new Set(others)].filter(a => !traps.includes(a)))
-    .slice(0, 3 - traps.length);
+  let pool3 = [...new Set(others)].filter(a => !traps.includes(a));
+  /* A list that mixes words and phrases ("his", "her son") offers wrong
+     choices as long as the right one when it has enough of them: a lone
+     word among three phrases would give itself away. */
+  const length = text => text.split(" ").length;
+  const alike = pool3.filter(a => length(a) === length(answer));
+  if (alike.length >= 3 - traps.length) pool3 = alike;
+  const rest = shuffle(pool3).slice(0, 3 - traps.length);
   const distractors = [...traps, ...rest];
   return { word, prompt: word.fr, answer, options: shuffle([answer, ...distractors]) };
 }
