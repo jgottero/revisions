@@ -479,6 +479,35 @@ const VOCABULARY = {
       ]
     },
     {
+      /* The notebook's table, then the rule put to work: in English the
+         possessive agrees with the one who owns, never with the thing
+         owned. Marie's son is "her son", Paul's daughter "his daughter".
+         The phrases offer the other owner as a trap, so the choice is
+         between his and her, not only between two nouns. */
+      id: "possessives",
+      title: "Possessive determiners",
+      subtitle: "Les déterminants possessifs : on accorde avec celui qui possède",
+      words: [
+        { fr: "Mon, ma, mes", en: ["my"], heard: ["mai"] },
+        { fr: "Ton, ta, tes", en: ["your"], heard: ["you're", "yore"] },
+        { fr: "Son, sa, ses (à un garçon)", en: ["his"], heard: ["hiss"] },
+        { fr: "Son, sa, ses (à une fille)", en: ["her"], heard: ["hur"] },
+        { fr: "Son, sa, ses (à une chose ou un animal)", en: ["its"], heard: ["it's"] },
+        { fr: "Notre, nos", en: ["our"], heard: ["hour"] },
+        { fr: "Votre, vos", en: ["your"], heard: ["you're", "yore"] },
+        { fr: "Leur, leurs", en: ["their"], heard: ["there", "they're"] },
+
+        { fr: "Son fils (le fils de Marie)", en: ["her son"], heard: ["her sun"], traps: ["his son"] },
+        { fr: "Sa fille (la fille de Paul)", en: ["his daughter"], traps: ["her daughter"] },
+        { fr: "Sa tante (la tante de Hugo)", en: ["his aunt"], traps: ["her aunt"] },
+        { fr: "Son oncle (l'oncle de Léa)", en: ["her uncle"], traps: ["his uncle"] },
+        { fr: "Ses couleurs (les couleurs du drapeau)", en: ["its colours", "its colors"], traps: ["it's colours", "his colours", "her colours"] },
+        { fr: "Leurs enfants", en: ["their children"], traps: ["theirs children", "their childs"] },
+        { fr: "Notre grand-mère", en: ["our grandmother"], traps: ["ours grandmother"] },
+        { fr: "Vos cousins", en: ["your cousins"], traps: ["yours cousins", "you cousins"] }
+      ]
+    },
+    {
       /* ---- The younger one's English ----
          The CE2 learns the same numbers as their brother, but only to
          fifteen and only two ways: hear one and write the figure, or
