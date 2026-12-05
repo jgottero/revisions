@@ -508,6 +508,39 @@ const VOCABULARY = {
       ]
     },
     {
+      /* The notebook's words to describe someone, then a few phrases
+         that use them. Two mistakes to catch there: the adjective goes
+         before the noun ("long hair", not "hair long"), and hair takes
+         no s ("long hairs" is a few strands, not a head of hair). */
+      id: "physical",
+      title: "Physical description",
+      subtitle: "Décrire quelqu'un : les cheveux, les yeux, l'âge",
+      words: [
+        { fr: "Cheveux", en: ["hair"], heard: ["hare", "hear"] },
+        { fr: "Yeux", en: ["eyes"], heard: ["eye", "ice"] },
+        // Blond and blonde sound the same: the dictation takes both.
+        { fr: "Blond", en: ["blond", "blonde"], heard: ["bland"] },
+        // "Brun" for hair is dark, as the notebook has it.
+        { fr: "Brun", en: ["dark"], heard: ["dock", "duck"] },
+        { fr: "Court", en: ["short"], heard: ["shorts", "shot"] },
+        { fr: "Long", en: ["long"], heard: ["lung", "along"] },
+        { fr: "Raide", en: ["straight"], heard: ["strait", "straights"] },
+        { fr: "Bouclé", en: ["curly"], heard: ["curley", "curli"] },
+        { fr: "Jeune", en: ["young"], heard: ["yang", "jung"] },
+        { fr: "Âgé", en: ["old"], heard: ["hold", "olde"] },
+        { fr: "Chauve", en: ["bald"], heard: ["bold", "balled", "bawled"] },
+        { fr: "Lunettes", en: ["glasses"], heard: ["glass", "classes"] },
+        { fr: "Lunettes de soleil", en: ["sunglasses"], heard: ["sun glasses", "sunglass"] },
+
+        // All four words long, so that a phrase is offered among phrases.
+        { fr: "Elle a les cheveux longs", en: ["she has long hair"], traps: ["she has hair long", "she has long hairs"] },
+        { fr: "Il a les cheveux bouclés", en: ["he has curly hair"], traps: ["he has hair curly", "he has curly hairs"] },
+        { fr: "Mon père porte des lunettes", en: ["my father wears glasses"], traps: ["my father wear glasses", "my father wears glass"] },
+        { fr: "Son oncle est chauve (l'oncle de Léa)", en: ["her uncle is bald"], traps: ["his uncle is bald"] },
+        { fr: "Ma grand-mère est âgée", en: ["my grandmother is old"] }
+      ]
+    },
+    {
       /* ---- The younger one's English ----
          The CE2 learns the same numbers as their brother, but only to
          fifteen and only two ways: hear one and write the figure, or
